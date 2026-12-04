@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "storeguard: Free security scanner for vibe-coded online stores"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/storeguard"
+url: "https://www.ahmadzia.com/tools/storeguard"
+keywords:
+  - vibe coding security
+  - supabase security
+  - leaked api keys
+  - exposed env file
+  - website security scan
