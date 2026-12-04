@@ -1,0 +1,53 @@
+{
+  "name": "storeguard",
+  "version": "0.1.0",
+  "description": "Security scanner for vibe-coded online stores. Finds leaked API keys in JS bundles, open Supabase tables, exposed .env and .git files, missing security headers and payment keys in the browser.",
+  "type": "module",
+  "bin": {
+    "storeguard": "bin/storeguard.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "security",
+    "scanner",
+    "vibe-coding",
+    "supabase",
+    "rls",
+    "api-keys",
+    "secrets",
+    "ecommerce",
+    "lovable",
+    "bolt",
+    "cursor",
+    "v0",
+    "shopify",
+    "stripe",
+    "security-headers"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/storeguard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/storeguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/storeguard/issues"
+  }
+}
