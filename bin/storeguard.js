@@ -6,9 +6,9 @@ import { SEVERITY_ORDER } from '../src/report.js';
 const HELP = `storeguard - security scanner for vibe-coded online stores
 
 Usage:
-  npx storeguard <url>                 Scan a live store (passive checks)
-  npx storeguard <url> --authorized    Also test Supabase / Firebase access rules (read-only)
-  npx storeguard <folder>              Scan a local project or build folder (e.g. . or ./dist)
+  npx vibe-storeguard <url>                 Scan a live store (passive checks)
+  npx vibe-storeguard <url> --authorized    Also test Supabase / Firebase access rules (read-only)
+  npx vibe-storeguard <folder>              Scan a local project or build folder (e.g. . or ./dist)
 
 Options:
   --authorized        You own this store or have written permission to test it

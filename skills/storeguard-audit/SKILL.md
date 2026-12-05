@@ -29,7 +29,7 @@ Audit a small online store or web app for the security mistakes AI app builders 
 If Node.js 18+ is available, run:
 
 ```bash
-npx storeguard@latest <url>
+npx vibe-storeguard@latest <url>
 ```
 
 If the user confirms they own the store, add `--authorized` to also test which Supabase tables and Firebase databases are readable with the public key. Add `--json` if you want to parse the output.
@@ -41,7 +41,7 @@ If you cannot run commands, do the checks by hand with whatever fetch or browse 
 If Node.js is available, run in the project root:
 
 ```bash
-npx storeguard@latest .
+npx vibe-storeguard@latest .
 ```
 
 Then also review by reading code, because a scanner cannot judge intent:

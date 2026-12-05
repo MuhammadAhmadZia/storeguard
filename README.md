@@ -1,13 +1,15 @@
 # storeguard
 
 <!-- badges -->
-[![npm](https://img.shields.io/npm/v/storeguard?color=3a7a4e&label=npm)](https://www.npmjs.com/package/storeguard) [![CI](https://github.com/MuhammadAhmadZia/storeguard/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadAhmadZia/storeguard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-0d2018)](LICENSE) [![Agent skill](https://img.shields.io/badge/agent%20skill-storeguard--audit-c5dfc9)](skills/storeguard-audit/SKILL.md) [![Guide](https://img.shields.io/badge/guide-ahmadzia.com-3a7a4e)](https://www.ahmadzia.com/tools/storeguard)
+[![npm](https://img.shields.io/npm/v/vibe-storeguard?color=3a7a4e&label=npm)](https://www.npmjs.com/package/vibe-storeguard) [![CI](https://github.com/MuhammadAhmadZia/storeguard/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadAhmadZia/storeguard/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-0d2018)](LICENSE) [![Agent skill](https://img.shields.io/badge/agent%20skill-storeguard--audit-c5dfc9)](skills/storeguard-audit/SKILL.md) [![Guide](https://img.shields.io/badge/guide-ahmadzia.com-3a7a4e)](https://www.ahmadzia.com/tools/storeguard)
 
 **Security scanner for vibe-coded online stores.** One command finds the mistakes AI app builders (Lovable, Bolt, v0, Cursor, Replit, Claude Code) keep shipping: API keys inside JavaScript bundles, Supabase tables anyone can read, public `.env` files, payment secrets in the browser and missing security headers.
 
 ```bash
-npx storeguard https://your-store.com
+npx vibe-storeguard https://your-store.com
 ```
+
+> On npm the package is called **vibe-storeguard** (the name `storeguard` is blocked on npm because a package called `store-guard` exists). Installing it gives you both the `vibe-storeguard` and `storeguard` commands.
 
 No install, no signup, no account. Runs on your machine. Your keys never leave it.
 
@@ -37,13 +39,13 @@ Every finding comes with a plain-English fix. Secret values are always masked in
 ### Scan a live store
 
 ```bash
-npx storeguard https://your-store.com
+npx vibe-storeguard https://your-store.com
 ```
 
 ### Test your database rules too (only for stores you own)
 
 ```bash
-npx storeguard https://your-store.com --authorized
+npx vibe-storeguard https://your-store.com --authorized
 ```
 
 With `--authorized`, storeguard uses the public Supabase key it found in your bundles to check which tables answer without a login. It reads at most one row per table, never writes anything, and only prints table and column names, never the data itself.
@@ -52,7 +54,7 @@ With `--authorized`, storeguard uses the public Supabase key it found in your bu
 
 ```bash
 cd my-store
-npx storeguard .
+npx vibe-storeguard .
 ```
 
 You can also point it at a build folder such as `./dist` or `./.next`.
@@ -60,7 +62,7 @@ You can also point it at a build folder such as `./dist` or `./.next`.
 ### Save a report for a client or teammate
 
 ```bash
-npx storeguard https://your-store.com --md storeguard-report.md
+npx vibe-storeguard https://your-store.com --md storeguard-report.md
 ```
 
 ### Use it in CI
@@ -79,7 +81,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 20
-      - run: npx storeguard@latest . --fail-on high
+      - run: npx vibe-storeguard@latest . --fail-on high
 ```
 
 ### Options

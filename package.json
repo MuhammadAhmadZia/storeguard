@@ -1,9 +1,10 @@
 {
-  "name": "storeguard",
+  "name": "vibe-storeguard",
   "version": "0.1.0",
   "description": "Security scanner for vibe-coded online stores. Finds leaked API keys in JS bundles, open Supabase tables, exposed .env and .git files, missing security headers and payment keys in the browser.",
   "type": "module",
   "bin": {
+    "vibe-storeguard": "bin/storeguard.js",
     "storeguard": "bin/storeguard.js"
   },
   "main": "src/index.js",
